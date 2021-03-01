@@ -2,12 +2,16 @@
 * The whole group (Erika, Suvi, Panu) 
 > > planning the final project, searching for new corpus
 
-# Thu 25 Feb 12.00-14 
+# Thu 25 Feb, 12.00-14 
 * The whole group (Erika, Suvi, Panu)
 > > searching for the new corpus, planning, dividing tasks
 
-# Sun 28, 10.00-13.00
+# Sun 28 Feb, 10.00-13.00
 * Suvi
 > > tried implementing the stemming function and fixing the multi phrase search
 
 > > slight adjustment to the HTML code
+
+# Mon 1 March, 6.15-7.15
+* Suvi
+> > tried to get the stem search to work as its own function
