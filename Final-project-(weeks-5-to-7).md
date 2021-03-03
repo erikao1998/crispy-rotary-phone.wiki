@@ -15,3 +15,7 @@
 # Mon 1 March, 6.15-7.15
 * Suvi
 > > tried to get the stem search to work as its own function
+
+# Wed 3 March, 6.30-7.30
+* Suvi
+> > still trying to fix the stem search
