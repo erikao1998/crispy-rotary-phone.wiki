@@ -23,5 +23,7 @@
 # Thu 11 March, 12.00-16.00
 * The whole group (Erika, Suvi, Panu)
 > > tried to fix the stem search (in theory it works but it is way too slow to use, so it is disabled from the final version)
+
 > > added the number of found articles
+
 > > redesigned the UI and implemented the changes
